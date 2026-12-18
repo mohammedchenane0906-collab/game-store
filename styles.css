@@ -1,0 +1,118 @@
+body {
+            margin:0;
+        }
+        .header {
+            background-color: rgb(153, 153, 240);
+            display:flex;
+            justify-content: space-between;
+            align-items: center;
+            padding:10;
+            padding-left: 50px;
+            padding-right: 50px;
+            padding-top: 10px;
+            padding-bottom: 10px;
+
+
+        }
+        .header-links a {
+            color: white;
+            padding:5px 20px;
+            text-decoration: none;
+        } 
+        .header-links a:hover {
+            background-color: rosybrown;
+        }
+        .header-links button {
+            background-color: rosybrown;
+            color:white;
+        }
+        .landing-page{
+            background-color: rgb(153, 153, 240);
+            display:flex;
+            justify-content: space-between;
+            padding:10;
+            padding-left: 50px;
+            padding-right: 50px;
+            padding-top: 20px;
+            padding-bottom: 20px;
+            border-radius: 0 0 50px 50px;
+
+        }
+        .landing-page-section{
+            color: white;
+        }
+        .SEARCH input{
+            border-radius: 50px;
+            border: none;
+            height: 20px;
+            padding: 10px;
+            
+        }
+        .SEARCH button{
+            position:absolute;
+            background-color: rosybrown;
+            color:white;
+            border-radius: 20px;
+            height: 35px;
+        }
+        .SEARCH button:hover {
+            background-color: gainsboro;
+        }
+        .image-const img{
+            border-radius: 20px;
+        }
+        .trending-constrainer{
+            padding:10;
+            padding-left: 50px;
+            padding-right: 50px;
+            padding-top: 20px;
+        }
+        .trending-constrainer span{
+            color: red;
+
+        }
+
+        .trending-header{
+            display:flex;
+            justify-content: space-between;
+            align-items:center ;
+
+        }
+        .trending-header h1{
+            margin-top: 0;
+            color: blue;
+        }
+      
+        .trending-cards{
+            display: flex;
+            gap: 12px;
+        }
+        .trending-cards img{
+            width: 300px;
+            border-radius: 20px 20px 0 0;
+
+        }
+
+        .cards-info{
+            display: flex;
+            justify-content: space-between;
+            align-items:center ;
+            padding: 10px 35px;
+        }
+        .cards-info{ 
+            display: flex;
+        }
+        .card{
+            width:300px;
+            background-color: rgb(224, 213, 213);
+        }
+        .cards-info img{
+            width: 50px;
+        }
+         .trending-card img{
+            width: 300px;
+            border-radius: 40px 20px 0 0;
+
+        }
+
+       

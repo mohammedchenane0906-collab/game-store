@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<head>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chicle&family=Edu+VIC+WA+NT+Hand:wght@400..700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css" />
+    <title>Game Store</title>
+
+
+</head>
+    
+<body>
+   <!-- HEADER -->
+   
+    <div class="header">
+        <img src="data:image/png;base64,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"   width="60"/>
+        
+        <div class="header-links">
+            <a href="site1.html">Home</a>
+            <a href="#">Shop</a>
+            <a href="#">email</a>
+            <button>Sign in</button>
+        
+        </div>
+    </div>
+
+        <!-- Landing Page -->
+         <div class="landing-page">
+            <div class="landing-page-section">
+            <span>Welcome To Store!</span> 
+        </div>
+        <div class="SEARCH">
+            <input placeholder="start typing..."/>
+            <button>SEARCH</button>
+        </div>
+        <div class="image-const">
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTJqyz60tFhAztm9xHOwXtL7lO9H6vuKIzeR86AkqF1ZEMhBRIGGdKDtxo_VzRvclCHP5NgQ&s=10" width="250px"/>
+        </div>
+    </div>
+    <!--Trending Games-->
+    <div class="trending-constrainer">
+        <span>Trending</span>
+
+        <div class="trending-header">
+           <h1>Trending Games</h1>
+           <button class="SEARCH button">view all</button>
+           </div>
+
+           <div class="trending-cards">
+               <div class="card">
+                  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPhCRrOTeirpsj5y9mw3RA6IdBgTlsOIizDHQPa7PHRw&s=10"/>
+                  <div class="cards-info">
+                    <div class="cards-name">
+                       <p>adventure</p>
+                       <h3>red dead redemption</h3>
+                    </div>
+                    <a>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8D3ML94Q9oM2TJytKUZOzBFOecJTZQVzr7ffmcvhN2Q&s=10"  />
+                    </a>
+
+                </div>
+    </div>
+            <div class="card">
+                  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbN8KIV0pH70vebqKlB2aXRH4an2hZI-645uwCPObEOA&s"/>
+                  <div class="cards-info">
+                    <div class="cards-name">
+                       <p>sport</p>
+                       <h3>fifa 27</h3>
+                    </div>
+                    <a>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8D3ML94Q9oM2TJytKUZOzBFOecJTZQVzr7ffmcvhN2Q&s=10"  />
+                    </a>
+
+                  </div>
+    </div>
+    <div class="card">
+                  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHSE9Ol57EhYURBGa8mO77neNrbzHaXet0fhoAb3blaw&s=10"/>
+                  <div class="cards-info">
+                    <div class="cards-name">
+                       <p>action</p>
+                       <h3>last of us</h3>
+                    </div>
+                    <a>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8D3ML94Q9oM2TJytKUZOzBFOecJTZQVzr7ffmcvhN2Q&s=10"  />
+                    </a>
+
+                  </div>
+    </div>
+    <div class="card">
+                  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyRvaMfUGqWervCWEqaTPNob3V_14XrsA8lHNiTWW6PQ&s=10"/>
+                  <div class="cards-info">
+                    <div class="cards-name">
+                       <p>horror</p>
+                       <h3>residente evil</h3>
+                    </div>
+                    <a>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8D3ML94Q9oM2TJytKUZOzBFOecJTZQVzr7ffmcvhN2Q&s=10"  />
+                    </a>
+
+                  </div>
+    </div>
+   
+   
+
+
+</body>
